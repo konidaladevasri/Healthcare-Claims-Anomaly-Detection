@@ -221,3 +221,19 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Private Cotiviti deliverables
+assessment_deliverables/
+private/
+*Cotiviti*.pptx
+*Cotiviti*.docx
+*Cotiviti*.pdf
+*cotiviti*.mp4
+*Technical_solution_analyst*.docx
+
+# Raw datasets
+data/raw/
+data/private/
+
+# Local settings
+.vscode/
+.idea/
