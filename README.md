@@ -2,6 +2,8 @@
 
 An end-to-end healthcare analytics project that combines explainable business rules with Isolation Forest to identify unusual claims for human review.
 Built using synthetic Synthea data, the project leverages Microsoft Fabric, PySpark, Python, Scikit-learn, and Streamlit to support data preparation, financial validation, anomaly detection, and interactive claim review.
+## Live Demo
+[Launch Healthcare Claims Review Dashboard](https://healthcare-claims-anomaly-detection-ur2ibbqriygvjqhbbheuqs.streamlit.app/)
 
 ## Project Overview
 
