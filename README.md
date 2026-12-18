@@ -1,8 +1,7 @@
-# Healthcare-Claims-Anomaly-Detection
-Explainable healthcare claims anomaly detection using Microsoft Fabric, PySpark, Python, Isolation Forest, rule-based screening, and Streamlit for human review of unusual claims.
 # Explainable Healthcare Claims Anomaly Detection
 
-An end-to-end healthcare analytics project combining explainable business rules and unsupervised machine learning to identify unusual healthcare claims for human review.
+An end-to-end healthcare analytics project that combines explainable business rules with Isolation Forest to identify unusual claims for human review.
+Built using synthetic Synthea data, the project leverages Microsoft Fabric, PySpark, Python, Scikit-learn, and Streamlit to support data preparation, financial validation, anomaly detection, and interactive claim review.
 
 ## Project Overview
 
